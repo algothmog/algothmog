@@ -10,7 +10,8 @@ Portfolio en ligne : **https://algothmog.github.io/**
 ## Stack technique
 
 - **Programmation & Embarqué :** C, C++, Python, Raspberry Pi 4, vision par ordinateur (YOLO), communication série UART, Betaflight (SpeedyBee)
-- **Électronique & CAO :** Altium Designer (schémas, empreintes, routage PCB double face), bases analogique/numérique/logique, soudure de composants (traversant, câblage)
+- **Électronique & CAO :** Altium Designer (saisie de schéma, empreintes, routage PCB double face), Quartus II, FPGA Logique, bases analogique/numérique/logique, soudure de composants (traversant, câblage)
+- **Automatisme :** Control Expert, Grafcet, Langage Ladder, notions de commande, diagnostic et maintenance d'équipements automatisés
 - **Électrotechnique & Sécurité :** Monophasé, triphasé sinusoïdal, diagnostics sur armoires industrielles (multimètre, ohmmètre, oscilloscope), normes NF C 15-100 / NF C 18-510, habilitation électrique B1V (habilitable)
 - **Prototypage & Atelier :** Impression 3D FDM et résine (autodidacte : réglages, maintenance, dépannage), modélisation 3D, soudure à l'arc (châssis tubulaires acier)
 
@@ -30,6 +31,5 @@ Portfolio en ligne : **https://algothmog.github.io/**
 ## Contact
 
 - Portfolio : https://algothmog.github.io/
-- Email universitaire : alexian.pecher@etu.univ-poitiers.fr
-- Email personnel : alexian.pecher@gmail.com
+- Email : alexian.pecher@etu.univ-poitiers.fr
 - LinkedIn : https://www.linkedin.com/in/alexian-pecher-3589b3445/
